@@ -1,0 +1,203 @@
+import type { TimelineMilestone } from '../types/archive';
+
+export const TIMELINE_MILESTONES: TimelineMilestone[] = [
+  {
+    id: 'ms-1972',
+    year: '1972',
+    sortYear: 1972,
+    era: 'Foundation (1972–1979)',
+    title: 'Institutional Genesis at Unit-I, Bapujinagar',
+    summary:
+      'Rajdhani College begins its journey in 1972 as an evening college of B.J.B. College, Bhubaneswar at Unit-I, Bapujinagar.',
+    details: ['Foundational campus roots prior to moving to Baramunda in 1979.'],
+    sourceCitation: '',
+    status: 'verified',
+  },
+  {
+    id: 'ms-1979',
+    year: '1979',
+    sortYear: 1979,
+    era: 'Foundation (1972–1979)',
+    title: 'Independent Status at Baramunda & Establishment of NCC 1/3 COY',
+    summary:
+      'Rajdhani College attains full-fledged independent status at Baramunda, Bhubaneswar, and establishes its NCC Army Wing (1/3 COY) as a sub-unit of 6th Odisha Battalion, NCC, Puri under Berhampur Group.',
+    details: [
+      'First NCC Officer commissioned: Lt. B.N. Pattnaik (13.10.1979 – 30.06.1982).',
+      'Co-curricular ecosystem comprises NCC (Army), Red Cross, and NSS.',
+    ],
+    sourceCitation: '',
+    status: 'verified',
+    image: '/images/2025/2025_p438_1.jpg',
+  },
+  {
+    id: 'ms-2003-2015',
+    year: '2003–2015',
+    sortYear: 2010,
+    era: 'Pre-Archive Honours (2003–2015)',
+    title: 'National Parades, Governor’s Cup & CM’s Medals',
+    summary:
+      'Two decades of distinction spanning RDC New Delhi, TSC New Delhi, Sahara Award, Rajib Gandhi Award, Governor’s Cup, CM’s Medal & Cup, and State RDC 2015 Parade Champion.',
+    details: [
+      'First recorded Roll of Honour citation: Sgt S.R. Sasmal (RDC Delhi 2003), followed by SUO Tapaswini Mohanty (RDC Delhi 2004 & Sahara Award 2004).',
+      'State RDC 2015 Parade Champion Shield awarded to Rajdhani College.',
+    ],
+    sourceCitation: '',
+    status: 'verified',
+    image: '/images/2016/2016_p25_2.jpg',
+  },
+  {
+    id: 'ms-2016',
+    year: '2016',
+    sortYear: 2016,
+    era: 'Annual Archive (2016–2026)',
+    title: 'Best Institution Award, State Parade Shield & National Camps',
+    summary:
+      '48 cadets (30 SD, 18 SW); won State Level Republic Day Parade Champion Shield 2016 and Best Institution felicitation by 6(O) Bn Puri; 3 cadets at TSC New Delhi; Capt. Dr. Bibhuti Bhusan Mohapatra assumes ANO charge (02.04.2016).',
+    details: [
+      '15 alumni careers recorded across Indian Army Artillery, BSF, ITBP, CISF, Police, Forest, Fire Service, and Education.',
+      'B Cert: 12/18 passed (66.67%); C Cert: 6/8 appeared passed (75%).',
+    ],
+    sourceCitation: '',
+    status: 'verified',
+    image: '/images/2016/2016_p25_2.jpg',
+  },
+  {
+    id: 'ms-2017',
+    year: '2017',
+    sortYear: 2017,
+    era: 'Annual Archive (2016–2026)',
+    title: 'YEP Singapore Representation, State RDC Seal & 100% B-Cert Pass',
+    summary:
+      '50 cadets (36 SD, 14 SW); SUO Srichandan Dash selected for Youth Exchange Programme (YEP) Singapore & IMA Attachment Dehradun; 100% pass rate (24/24) in B Certificate Exam.',
+    details: [
+      'State RDC 2017 Seal Winner jointly with BJB Auto College.',
+      '15 cadets volunteered at Asian Athletics Championship, Kalinga Stadium.',
+    ],
+    sourceCitation: '',
+    status: 'verified',
+    image: '/images/2017/2017_p66_5.jpg',
+  },
+  {
+    id: 'ms-2018',
+    year: '2018',
+    sortYear: 2018,
+    era: 'Annual Archive (2016–2026)',
+    title: 'ANO PRCN at OTA Kamptee, RDC Delhi & 100% C-Cert Pass',
+    summary:
+      '52 cadets (38 SD, 14 SW); Capt. Dr. Bibhuti Bhusan Mohapatra completes PRCN Training at OTA Kamptee (Shivaji Coy); 100% pass (18/18 appeared) in C Certificate Exam; SUO Manoj Pradhan & JUO Jyotirmaya Behera attend RDC.',
+    details: [
+      'Alumni placements recorded in 9th Gorkha, 18 Grenadier, CRPF, and Commissionerate Police.',
+      'Navy Band Concert at KIIT University and EBSB Udaipur participation.',
+    ],
+    sourceCitation: '',
+    status: 'verified',
+    image: '/images/2018/2018_p222_2.jpg',
+  },
+  {
+    id: 'ms-2019',
+    year: '2019',
+    sortYear: 2019,
+    era: 'Annual Archive (2016–2026)',
+    title: 'Swachh Bharat Summer Internship 2.0, Kargil Victory Day & AAC',
+    summary:
+      '49 cadets (36 SD, 13 SW); Fit India Movement, Swachh Bharat 2.0 at Kalinga Stadium, Plogging & Gandhi Jayanti Exhibition; Lt. Col. R.K. Patro visits unit to honour RDC cadet SUO Manoj Pradhan.',
+    details: [
+      'AAC Sikh Regimental Centre Ramgarh, NEFT Dibrugarh, and EBSB Udaipur conducted.',
+    ],
+    sourceCitation: '',
+    status: 'verified',
+    image: '/images/2019/2019_p257_2.jpg',
+  },
+  {
+    id: 'ms-2020',
+    year: '2020',
+    sortYear: 2020,
+    era: 'Annual Archive (2016–2026)',
+    title: 'RDC New Delhi Selection & COVID-19 Community Response',
+    summary:
+      '56 cadets (44 SD, 12 SW); SUO Deepak Behera completes IGC, Pre-RDC, and RDC New Delhi (Dec 2020 – Jan 2021); JUO Karunakar Hansdash attends RDC 2020; Online EBSB (8 cadets) and Exercise NCC Yogdan pandemic outreach.',
+    details: [
+      '13 cadets authored pandemic awareness essays alongside Vocal for Local & Fit India drives.',
+    ],
+    sourceCitation: '',
+    status: 'verified',
+    image: '/images/2020/2020_p284_2.jpg',
+  },
+  {
+    id: 'ms-2021',
+    year: '2021',
+    sortYear: 2021,
+    era: 'Annual Archive (2016–2026)',
+    title: '2021–24 Cadet Cohort & Dual DG Medallions',
+    summary:
+      '51 cadets enrolled across 3rd, 2nd, and 1st Year; SUO Deepak Behera achieves RDC 2021 & DG Medallion 2021, and JUO Ipsita Paikray earns DG Medallion 2021.',
+    details: ['Continued senior-division leadership across post-pandemic resumption.'],
+    sourceCitation: '',
+    status: 'verified',
+  },
+  {
+    id: 'ms-2022',
+    year: '2022',
+    sortYear: 2022,
+    era: 'Annual Archive (2016–2026)',
+    title: 'DDG Appreciation, Lingaraj Heritage Cleaning & Dual RDC Delhi',
+    summary:
+      '44 cadets (43 SD, 1 SW); DDG appreciation letter for best parade presentation in Bhubaneswar, Mega Blood Donation Drive, Lingaraj Temple cleaning, Fire Fighter training, and RDC Delhi 2022 selections (SUO Srustidhar Das & SUO Sanketha Hembram).',
+    details: ['Intellectual meet with IFS Dipak Bhora & Alumni Ex-Cadets Meet.'],
+    sourceCitation: '',
+    status: 'verified',
+    image: '/images/2022/2022_p365_1.jpg',
+  },
+  {
+    id: 'ms-2023',
+    year: '2023',
+    sortYear: 2023,
+    era: 'Annual Archive (2016–2026)',
+    title: 'State RDC Parade Champion, TSC Delhi & Agniveer Counseling',
+    summary:
+      '46 SD cadets; State RDC 2023 Parade Champion, CDT Manoj Hansdah at TSC Delhi 2023, CATC-1 & CATC-2 Puri, BN-level training at BJB College, Agniveer Air Force career counseling, and Hockey volunteer service.',
+    details: ['Institutional Parade classes conducted Aug 2023 – Jan 2024 with 45 cadets.'],
+    sourceCitation: '',
+    status: 'verified',
+    image: '/images/2023/2023_p177_1.jpg',
+  },
+  {
+    id: 'ms-2024',
+    year: '2024',
+    sortYear: 2024,
+    era: 'Annual Archive (2016–2026)',
+    title: 'EBSB Rourkela, ALC, AAC & Annual Trekking (2024–25 Session)',
+    summary:
+      '50 SD cadets; 6 major camps including ATC-2, Advance Leadership Camp, Army Attachment Camp, EBSB Rourkela, ATC-IV, and Annual Trekking Camp (Jan 2025), alongside State Independence Day Parade & Half Marathon duty.',
+    details: ['76th NCC Day & Mega Blood Donation Camp observed.'],
+    sourceCitation: '',
+    status: 'verified',
+    image: '/images/2024/2024_p397_1.jpg',
+  },
+  {
+    id: 'ms-2025',
+    year: '2025',
+    sortYear: 2025,
+    era: 'Annual Archive (2016–2026)',
+    title: 'NIM Uttarkashi, Coastal Trek Balasore & 19 Outreach Programmes',
+    summary:
+      '52 SD cadets; 2 National Camps (Leadership & Team Building at NIM Uttarkashi; Odisha Coastal Trek Batch-II at Balasore) + 7 State CATC camps; 19 outreach events including Har Ghar Tiranga 140m Flag Walkathon & 76th NCC Day.',
+    details: ['IDSSC Team Felicitation Ceremony held on 21 August 2025 with 35 cadets.'],
+    sourceCitation: '',
+    status: 'verified',
+    image: '/images/2025/2025_p438_1.jpg',
+  },
+  {
+    id: 'ms-2026',
+    year: '2026',
+    sortYear: 2026,
+    era: 'Annual Archive (2016–2026)',
+    title: 'NIMAS Dirang Sports Climbing & 2026 Civic Initiatives',
+    summary:
+      '52 SD cadets; National Sports Climbing Course at NIMAS, Dirang, Arunachal Pradesh (June 2026) and 11 institutional/civic activities through November 2026 under Capt. Dr. Bibhuti Bhusan Mohapatra.',
+    details: ['Swachh Bharat Shramdaan, Nasha Mukt Bharat Abhiyan, and International Students Day at Kalinga Stadium.'],
+    sourceCitation: '',
+    status: 'verified',
+    image: '/images/2026/2026_p472_1.jpg',
+  },
+];

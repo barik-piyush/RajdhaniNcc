@@ -1,0 +1,321 @@
+/* Header & Navigation — Balanced Indian Army Command Bar */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--header-height);
+  z-index: 900;
+  background: rgba(9, 14, 9, 0.96);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--color-border-olive);
+}
+
+/* Subtle 3px NCC Tri-Service Razor Strip at top edge */
+.site-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--color-ncc-red) 0%,
+    var(--color-ncc-red) 33.33%,
+    var(--color-ncc-navy) 33.33%,
+    var(--color-ncc-navy) 66.66%,
+    var(--color-ncc-sky) 66.66%,
+    var(--color-ncc-sky) 100%
+  );
+}
+
+.site-header__inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+  flex-shrink: 1;
+}
+
+.brand-mark__text {
+  min-width: 0;
+}
+
+.brand-mark__title {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.92rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--color-ink-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-mark__sub {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--color-brass);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 520px) {
+  .brand-mark__title {
+    font-size: 0.8rem;
+  }
+
+  .brand-mark__sub {
+    font-size: 0.65rem;
+  }
+}
+
+.nav-desktop {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.nav-link {
+  padding: 0.5rem 0.72rem;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-ink-secondary);
+  transition: color var(--duration-fast), background-color var(--duration-fast);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.nav-link:hover,
+.nav-link--active {
+  color: var(--color-ink-primary);
+  background: rgba(131, 163, 107, 0.2);
+}
+
+.nav-link--active {
+  color: var(--color-brass);
+  box-shadow: inset 0 -2px 0 var(--color-brass);
+}
+
+.nav-dropdown {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.nav-dropdown__trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: transparent;
+  border: none;
+  padding: 0.5rem 0.72rem;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-ink-secondary);
+  white-space: nowrap;
+}
+
+.nav-dropdown__trigger:hover,
+.nav-dropdown__trigger[aria-expanded='true'] {
+  color: var(--color-ink-primary);
+  background: rgba(131, 163, 107, 0.2);
+}
+
+.nav-dropdown__menu {
+  position: absolute;
+  top: calc(100% + 0.55rem);
+  right: 0;
+  min-width: 260px;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-brass);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-lg);
+  padding: 0.5rem;
+  display: grid;
+  gap: 0.25rem;
+  z-index: 950;
+}
+
+.nav-dropdown__item {
+  display: block;
+  padding: 0.62rem 0.85rem;
+  border-radius: var(--radius-xs);
+  font-size: var(--text-sm);
+  color: var(--color-ink-secondary);
+}
+
+.nav-dropdown__item:hover,
+.nav-dropdown__item--active {
+  background: rgba(226, 190, 74, 0.16);
+  color: var(--color-brass);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-shrink: 0;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  height: 38px;
+  padding: 0 0.8rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--color-border-olive);
+  background: rgba(36, 49, 28, 0.35);
+  color: var(--color-ink-primary);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+.icon-btn:hover {
+  border-color: var(--color-brass);
+  color: var(--color-brass);
+}
+
+@media (max-width: 480px) {
+  .icon-btn__label {
+    display: none;
+  }
+}
+
+.mobile-menu-toggle {
+  display: none;
+}
+
+@media (max-width: 1220px) {
+  .nav-desktop {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+}
+
+.mobile-drawer {
+  position: fixed;
+  top: var(--header-height);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 890;
+  background: rgba(9, 14, 9, 0.98);
+  padding: var(--space-5);
+  overflow-y: auto;
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+}
+
+.mobile-drawer__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1.05rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--color-border-olive);
+  background: var(--color-bg-secondary);
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: var(--text-sm);
+  color: var(--color-ink-primary);
+}
+
+.mobile-drawer__link--active {
+  border-color: var(--color-brass);
+  color: var(--color-brass);
+}
+
+/* Footer */
+.site-footer {
+  background: #060a06;
+  border-top: 2px solid var(--color-olive-deep);
+  padding: var(--space-16) 0 var(--space-8);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
+  gap: var(--space-10);
+}
+
+@media (max-width: 960px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.footer-heading {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-brass);
+  margin: 0 0 var(--space-4);
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+  font-size: var(--text-sm);
+  color: var(--color-ink-secondary);
+}
+
+.footer-links a:hover {
+  color: var(--color-brass);
+}
+
+.footer-bottom {
+  margin-top: var(--space-12);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-4);
+  font-size: var(--text-xs);
+  color: var(--color-ink-muted);
+}
