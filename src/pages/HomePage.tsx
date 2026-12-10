@@ -79,24 +79,27 @@ export function HomePage() {
 
   const featuredActivity = ACTIVITIES_ARCHIVE.find((a) => a.id === 'act-2025-4') ?? ACTIVITIES_ARCHIVE[0];
   const secondaryActivities = ACTIVITIES_ARCHIVE.filter((a) =>
-    ['act-2016-5', 'act-2017-3', 'act-2022-1', 'act-2026-2'].includes(a.id)
-  );
+    ['act-2026-2', 'act-2022-1', 'act-2017-3', 'act-2016-5'].includes(a.id)
+  ).sort((a, b) => b.year - a.year);
 
   const featuredHonours = ROLL_OF_HONOUR.filter((h) =>
     [20, 26, 27, 33, 34, 35, 36, 38, 39].includes(h.slNo)
-  );
+  ).sort((a, b) => (b.yearTag ?? 0) - (a.yearTag ?? 0) || b.slNo - a.slNo);
 
-  const previewPhotos = SITE_CONTENT.featuredGalleryIds.map((id) =>
-    GALLERY_PHOTOS.find((p) => p.id === id)
-  ).filter((p): p is GalleryPhoto => Boolean(p));
+  const previewPhotos = SITE_CONTENT.featuredGalleryIds
+    .map((id) => GALLERY_PHOTOS.find((p) => p.id === id))
+    .filter((p): p is GalleryPhoto => Boolean(p))
+    .sort((a, b) => b.year - a.year);
 
   const legacyHighlights = TIMELINE_MILESTONES.filter((m) =>
     ['ms-1979', 'ms-2016', 'ms-2020', 'ms-2025'].includes(m.id)
-  );
+  ).sort((a, b) => b.sortYear - a.sortYear);
 
   const featuredCamps = CAMPS_ARCHIVE.filter((c) =>
     ['camp-2016-8', 'camp-2017-6', 'camp-2020-4', 'camp-2025-6', 'camp-2026-1'].includes(c.id)
-  );
+  ).sort((a, b) => b.year - a.year);
+
+  const sortedReports = [...ANNUAL_REPORTS].sort((a, b) => b.year - a.year);
 
   return (
     <div ref={rootRef}>
@@ -462,7 +465,7 @@ export function HomePage() {
         <div className="container">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: 'var(--space-4)' }}>
             <div>
-              <span className="eyebrow">Roll of Honour · 2003–2023</span>
+              <span className="eyebrow">Roll of Honour · 2023–2003</span>
               <h2 id="achievements-heading" className="heading-section">
                 Roll of Honour &amp; National Selections
               </h2>
@@ -543,17 +546,17 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* SECTION 7 — YEAR-WISE CHRONICLES (2016–2026) */}
+      {/* SECTION 7 — YEAR-WISE CHRONICLES (2026–2016) */}
       <section className="section reveal-section" aria-labelledby="archive-heading">
         <div className="container">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: 'var(--space-4)' }}>
             <div>
               <span className="eyebrow">Unit History</span>
               <h2 id="archive-heading" className="heading-section">
-                Year-Wise Chronicles (2016–2026)
+                Year-Wise Chronicles (2026–2016)
               </h2>
               <p className="lead" style={{ marginTop: 'var(--space-3)' }}>
-                Explore every session from 2016 to 2026—cadet strengths, major camps, awards, and
+                Explore every session from 2026 to 2016—cadet strengths, major camps, awards, and
                 community initiatives.
               </p>
             </div>
@@ -564,7 +567,7 @@ export function HomePage() {
           </div>
 
           <div className="year-strip">
-            {ANNUAL_REPORTS.map((rep) => (
+            {sortedReports.map((rep) => (
               <Link
                 key={rep.year}
                 to={`/reports?year=${rep.year}`}

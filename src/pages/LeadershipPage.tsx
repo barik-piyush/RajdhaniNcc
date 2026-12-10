@@ -11,7 +11,7 @@ export function LeadershipPage() {
     <div>
       <PageHeader
         eyebrow="Command & ANO Lineage"
-        title="Leadership & NCC Officers (1979–Present)"
+        title="Leadership & NCC Officers (Present–1979)"
         description="Digital succession of Associate NCC Officers (ANOs) and Care Taker Officers (CTOs) commanding 1/3 COY NCC (Army Wing) at Rajdhani College since 1979."
         breadcrumb="Leadership & Officers"
         meta={`Present ANO: ${UNIT_IDENTITY.anoContact.rank} ${UNIT_IDENTITY.anoContact.name}`}
@@ -75,7 +75,7 @@ export function LeadershipPage() {
             </div>
 
             <div>
-              <span className="eyebrow">Digital Succession Ledger (1979–Present)</span>
+              <span className="eyebrow">Digital Succession Ledger (Present–1979)</span>
               <h2 className="heading-section" style={{ marginBottom: 'var(--space-5)' }}>
                 Unit NCC Officers & CTOs
               </h2>
@@ -92,7 +92,7 @@ export function LeadershipPage() {
                     </tr>
                   </thead>
                   <tbody>
-                    {OFFICER_SUCCESSION.map((o) => (
+                    {[...OFFICER_SUCCESSION].sort((a, b) => b.slNo - a.slNo).map((o) => (
                       <tr key={o.slNo}>
                         <td style={{ color: 'var(--color-ink-dark)', fontWeight: 600 }}>{o.slNo}</td>
                         <td style={{ color: 'var(--color-olive-deep)', fontWeight: 700 }}>{o.rank}</td>
@@ -159,7 +159,7 @@ export function LeadershipPage() {
               College, Battalion & Academy Mentors
             </h2>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 'var(--space-5)' }}>
-              {DOCUMENTED_INSTITUTIONAL_LEADERS.map((ldr) => (
+              {[...DOCUMENTED_INSTITUTIONAL_LEADERS].sort((a, b) => b.year.localeCompare(a.year)).map((ldr) => (
                 <article key={ldr.name} className="tactical-panel" style={{ padding: 'var(--space-5)' }}>
                   <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--color-brass)' }}>
                     {ldr.year}

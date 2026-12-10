@@ -24,9 +24,10 @@ export function CadetsPage() {
 
   const filteredCareers = CAREER_PLACEMENTS.filter(
     (c) => selectedSector === 'All' || c.sector === selectedSector
-  );
+  ).sort((a, b) => b.reportYear - a.reportYear);
 
-  const certificatePassRates = SITE_CONTENT.certificatePassRates;
+  const sortedBatchStrengths = [...BATCH_STRENGTHS].sort((a, b) => b.reportYear - a.reportYear);
+  const certificatePassRates = [...SITE_CONTENT.certificatePassRates].sort((a, b) => b.year - a.year);
 
   return (
     <div>
@@ -141,7 +142,7 @@ export function CadetsPage() {
 
       <section className="section">
         <div className="container">
-          <span className="eyebrow">Batch Strength (2016–2026)</span>
+          <span className="eyebrow">Batch Strength (2026–2016)</span>
           <h2 className="heading-section" style={{ marginBottom: 'var(--space-6)' }}>
             Year-Wise Cadet Enrollment &amp; Rank-Holders
           </h2>
@@ -161,7 +162,7 @@ export function CadetsPage() {
                 </tr>
               </thead>
               <tbody>
-                {BATCH_STRENGTHS.map((b) => (
+                {sortedBatchStrengths.map((b) => (
                   <tr key={b.reportYear}>
                     <td style={{ fontFamily: 'var(--font-display)', fontWeight: 700, color: 'var(--color-brass)' }}>
                       {b.reportYear}
@@ -188,11 +189,11 @@ export function CadetsPage() {
         </div>
       </section>
 
-      {/* Academic Course Results — ONLY Certificate Types & Pass Percentages (2016–2025) */}
+      {/* Academic Course Results — ONLY Certificate Types & Pass Percentages (2025–2016) */}
       <section className="section section--paper">
         <div className="container">
           <span className="eyebrow">Academic Course Results</span>
-          <h2 className="heading-section">‘B’ &amp; ‘C’ Certificate Passing Percentages (2016–2025)</h2>
+          <h2 className="heading-section">‘B’ &amp; ‘C’ Certificate Passing Percentages (2025–2016)</h2>
 
           <div className="table-wrap" tabIndex={0} aria-label="B and C Certificate Passing Percentages table" style={{ marginTop: 'var(--space-8)', background: '#fff', borderColor: 'rgba(38,51,30,0.28)' }}>
             <table className="data-table">

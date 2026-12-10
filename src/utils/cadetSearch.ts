@@ -69,7 +69,7 @@ export function searchCadetProfiles(rawQuery: string): CadetProfileMatch[] {
       campMap.set(cStr.toLowerCase(), { title: cStr });
     }
 
-    for (const c of CAMPS_ARCHIVE) {
+    for (const c of [...CAMPS_ARCHIVE].sort((a, b) => b.year - a.year)) {
       if (c.participants?.some((p) => nameMatches(p, entry.name))) {
         campMap.set(c.name.toLowerCase(), {
           title: c.name,
@@ -79,12 +79,13 @@ export function searchCadetProfiles(rawQuery: string): CadetProfileMatch[] {
       }
     }
 
-    const honours = ROLL_OF_HONOUR.filter((h) => nameMatches(h.name, entry.name)).map(
-      (h) => `${h.rank ? `${h.rank} ` : ''}${h.remark}`
-    );
+    const honours = [...ROLL_OF_HONOUR]
+      .sort((a, b) => (b.yearTag ?? 0) - (a.yearTag ?? 0) || b.slNo - a.slNo)
+      .filter((h) => nameMatches(h.name, entry.name))
+      .map((h) => `${h.rank ? `${h.rank} ` : ''}${h.remark}`);
 
     const certificates: string[] = [];
-    for (const exam of CERTIFICATE_RESULTS) {
+    for (const exam of [...CERTIFICATE_RESULTS].sort((a, b) => b.year - a.year)) {
       for (const cand of exam.candidates) {
         if (nameMatches(cand.name, entry.name)) {
           certificates.push(`‘${exam.certificateType}’ Certificate (${exam.year}): ${cand.status}`);
@@ -92,11 +93,14 @@ export function searchCadetProfiles(rawQuery: string): CadetProfileMatch[] {
       }
     }
 
-    const careerHit = CAREER_PLACEMENTS.find((car) => nameMatches(car.name, entry.name));
+    const careerHit = [...CAREER_PLACEMENTS]
+      .sort((a, b) => b.reportYear - a.reportYear)
+      .find((car) => nameMatches(car.name, entry.name));
 
-    const activities = ACTIVITIES_ARCHIVE.filter((act) =>
-      act.description.toLowerCase().includes(entry.name.toLowerCase())
-    ).map((act) => `${act.title} (${act.year})`);
+    const activities = [...ACTIVITIES_ARCHIVE]
+      .sort((a, b) => b.year - a.year)
+      .filter((act) => act.description.toLowerCase().includes(entry.name.toLowerCase()))
+      .map((act) => `${act.title} (${act.year})`);
 
     return {
       id: entry.id,
@@ -173,5 +177,12 @@ export function searchCadetProfiles(rawQuery: string): CadetProfileMatch[] {
     });
   }
 
-  return results.slice(0, 20);
+  return results
+    .sort((a, b) => {
+      const maxA = a.reportYears.length ? Math.max(...a.reportYears) : 0;
+      const maxB = b.reportYears.length ? Math.max(...b.reportYears) : 0;
+      if (maxB !== maxA) return maxB - maxA;
+      return b.batch.localeCompare(a.batch);
+    })
+    .slice(0, 20);
 }

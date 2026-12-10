@@ -19,22 +19,24 @@ export function AchievementsPage() {
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return ROLL_OF_HONOUR.filter((h) => {
-      if (cat !== 'All' && h.category !== cat) return false;
-      if (!q) return true;
-      return (
-        h.name.toLowerCase().includes(q) ||
-        h.remark.toLowerCase().includes(q) ||
-        (h.rank?.toLowerCase().includes(q) ?? false)
-      );
-    });
+    return [...ROLL_OF_HONOUR]
+      .sort((a, b) => (b.yearTag ?? 0) - (a.yearTag ?? 0) || b.slNo - a.slNo)
+      .filter((h) => {
+        if (cat !== 'All' && h.category !== cat) return false;
+        if (!q) return true;
+        return (
+          h.name.toLowerCase().includes(q) ||
+          h.remark.toLowerCase().includes(q) ||
+          (h.rank?.toLowerCase().includes(q) ?? false)
+        );
+      });
   }, [cat, query]);
 
   return (
     <div>
       <PageHeader
         eyebrow="Recognitions & Roll of Honour"
-        title="Digital Roll of Honour & Shields (2003–2026)"
+        title="Digital Roll of Honour & Shields (2026–2003)"
         description="Institutional parade shields, Best Institution felicitation, DDG appreciation, Officer PRCN firing honours, and all 39 cadet Roll of Honour citations."
         breadcrumb="Achievements"
       />
@@ -51,13 +53,13 @@ export function AchievementsPage() {
               <img src="/images/2016/2016_p25_2.jpg" alt="State Parade Champion Shield 2016" style={{ width: '100%', height: '200px', objectFit: 'cover' }} loading="lazy" />
               <div style={{ padding: 'var(--space-5)' }}>
                 <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--color-olive-deep)', fontWeight: 700 }}>
-                  2015 · 2016 · 2017 · 2023
+                  2023 · 2017 · 2016 · 2015
                 </span>
                 <h3 style={{ margin: '0.3rem 0 0.4rem', fontFamily: 'var(--font-heading)', color: 'var(--color-ink-dark)' }}>
                   State Level Republic Day Parade Champions
                 </h3>
                 <p style={{ margin: 0, fontSize: 'var(--text-sm)', color: 'var(--color-ink-dark-muted)' }}>
-                  Awarded State RDC Parade Champion in 2015, 2016 (PMG Square), and 2023, plus State RDC 2017
+                  Awarded State RDC Parade Champion in 2023, 2016 (PMG Square), and 2015, plus State RDC 2017
                   Seal Winner jointly with BJB Auto College.
                 </p>
               </div>
@@ -106,7 +108,7 @@ export function AchievementsPage() {
               <h2 className="heading-section">Roll of Honour Cadets (Sl. 1–39)</h2>
             </div>
             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--color-brass)' }}>
-              <Trophy size={15} /> 39 Unit Honours (2003–2023)
+              <Trophy size={15} /> 39 Unit Honours (2023–2003)
             </span>
           </div>
 

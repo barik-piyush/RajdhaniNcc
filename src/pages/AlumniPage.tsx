@@ -17,9 +17,12 @@ export function AlumniPage() {
 
   const filteredCareers = CAREER_PLACEMENTS.filter(
     (c) => selectedSector === 'All' || c.sector === selectedSector
-  );
+  ).sort((a, b) => b.reportYear - a.reportYear);
 
-  const notableAlumni = ROLL_OF_HONOUR.filter((h) => h.name !== 'Rajdhani College').slice(0, 12);
+  const notableAlumni = [...ROLL_OF_HONOUR]
+    .filter((h) => h.name !== 'Rajdhani College')
+    .sort((a, b) => (b.yearTag ?? 0) - (a.yearTag ?? 0) || b.slNo - a.slNo)
+    .slice(0, 12);
 
   return (
     <div>

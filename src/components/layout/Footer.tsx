@@ -30,7 +30,7 @@ export function Footer() {
             <h2 className="footer-heading">Unit & History</h2>
             <ul className="footer-links">
               <li><Link to="/about">About the Unit</Link></li>
-              <li><Link to="/history">History & Timeline (1979–2026)</Link></li>
+              <li><Link to="/history">History & Timeline (2026–1979)</Link></li>
               <li><Link to="/leadership">Leadership & Officers</Link></li>
               <li><Link to="/alumni">Career Achievements of Alumni</Link></li>
               <li><Link to="/training">Training & Syllabus</Link></li>

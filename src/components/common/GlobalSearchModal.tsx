@@ -46,7 +46,7 @@ export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
     if (!q) return [];
     const hits: SearchHit[] = [];
 
-    for (const o of OFFICER_SUCCESSION) {
+    for (const o of [...OFFICER_SUCCESSION].sort((a, b) => b.slNo - a.slNo)) {
       if (o.name.toLowerCase().includes(q) || o.rank.toLowerCase().includes(q)) {
         hits.push({
           id: `off-${o.slNo}`,
@@ -58,7 +58,7 @@ export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
       }
     }
 
-    for (const c of CAMPS_ARCHIVE) {
+    for (const c of [...CAMPS_ARCHIVE].sort((a, b) => b.year - a.year)) {
       if (c.name.toLowerCase().includes(q) || c.location.toLowerCase().includes(q)) {
         hits.push({
           id: c.id,
@@ -70,7 +70,7 @@ export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
       }
     }
 
-    for (const a of ACTIVITIES_ARCHIVE) {
+    for (const a of [...ACTIVITIES_ARCHIVE].sort((a, b) => b.year - a.year)) {
       if (
         a.title.toLowerCase().includes(q) ||
         a.description.toLowerCase().includes(q) ||
@@ -86,7 +86,7 @@ export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
       }
     }
 
-    for (const r of ANNUAL_REPORTS) {
+    for (const r of [...ANNUAL_REPORTS].sort((a, b) => b.year - a.year)) {
       if (
         r.title.toLowerCase().includes(q) ||
         r.summary.toLowerCase().includes(q) ||

@@ -25,7 +25,7 @@ export function CampsPage() {
   const [query, setQuery] = useState('');
 
   const years = useMemo(() => {
-    const yrs = Array.from(new Set(CAMPS_ARCHIVE.map((c) => c.year))).sort((a, b) => a - b);
+    const yrs = Array.from(new Set(CAMPS_ARCHIVE.map((c) => c.year))).sort((a, b) => b - a);
     return ['All', ...yrs.map(String)];
   }, []);
 
@@ -41,14 +41,14 @@ export function CampsPage() {
         c.participants?.some((p) => p.toLowerCase().includes(q)) ||
         c.participantCountLabel.toLowerCase().includes(q)
       );
-    });
+    }).sort((a, b) => b.year - a.year || Number(Boolean(b.image)) - Number(Boolean(a.image)));
   }, [yearFilter, catFilter, query]);
 
   return (
     <div>
       <PageHeader
         eyebrow="Field & National Training"
-        title="Camps & Expeditions (2016–2026)"
+        title="Camps & Expeditions (2026–2016)"
         description="Combined Annual Training Camps (CATC), ATC, Pre-RDC/RDC, TSC, EBSB, NIC, Trekking, Leadership (ALC/BLC), and Army Attachment Camps (AAC)."
         breadcrumb="Camps"
       />

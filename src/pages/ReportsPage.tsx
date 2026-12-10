@@ -10,9 +10,11 @@ export function ReportsPage() {
   const [yearFilter, setYearFilter] = useState<string>(initialYear);
   const [query, setQuery] = useState('');
 
+  const sortedReports = useMemo(() => [...ANNUAL_REPORTS].sort((a, b) => b.year - a.year), []);
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return ANNUAL_REPORTS.filter((r) => {
+    return sortedReports.filter((r) => {
       if (yearFilter !== 'All' && String(r.year) !== yearFilter) return false;
       if (!q) return true;
       return (
@@ -21,16 +23,16 @@ export function ReportsPage() {
         r.highlights.some((h) => h.toLowerCase().includes(q))
       );
     });
-  }, [yearFilter, query]);
+  }, [sortedReports, yearFilter, query]);
 
   return (
     <div>
       <PageHeader
         eyebrow="Digital Unit History"
-        title="Year-Wise Chronicles (2016–2026)"
-        description="Interactive digital summary of all 11 annual sessions—cadet strengths, major camps, honours, and community initiatives across 2016–2026."
+        title="Year-Wise Chronicles (2026–2016)"
+        description="Interactive digital summary of all 11 annual sessions—cadet strengths, major camps, honours, and community initiatives across 2026–2016."
         breadcrumb="Year-Wise Chronicles"
-        meta="11 Annual Sessions · 2016–2026 · Digital Interactive Overview"
+        meta="11 Annual Sessions · 2026–2016 · Digital Interactive Overview"
       />
 
       <section className="section">
@@ -42,7 +44,7 @@ export function ReportsPage() {
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search highlights, camps, awards across 2016–2026..."
+                placeholder="Search highlights, camps, awards across 2026–2016..."
                 aria-label="Search year chronicles"
               />
             </label>
@@ -53,8 +55,8 @@ export function ReportsPage() {
               onChange={(e) => setYearFilter(e.target.value)}
               aria-label="Filter by year"
             >
-              <option value="All">All 11 Years (2016–2026)</option>
-              {ANNUAL_REPORTS.map((r) => (
+              <option value="All">All 11 Years (2026–2016)</option>
+              {sortedReports.map((r) => (
                 <option key={r.year} value={String(r.year)}>
                   Session {r.year}
                 </option>

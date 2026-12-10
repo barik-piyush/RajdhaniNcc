@@ -3,18 +3,18 @@ import { ChevronDown, ChevronUp } from 'lucide-react';
 import { PageHeader } from '../components/common/PageHeader';
 import { TIMELINE_MILESTONES } from '../data/timeline';
 
-const ERAS = ['All', 'Foundation (1972–1979)', 'Pre-Archive Honours (2003–2015)', 'Annual Archive (2016–2026)'] as const;
+const ERAS = ['All', 'Annual Archive (2016–2026)', 'Pre-Archive Honours (2003–2015)', 'Foundation (1972–1979)'] as const;
 
 export function HistoryPage() {
   const [selectedEra, setSelectedEra] = useState<string>('All');
   const [expandedIds, setExpandedIds] = useState<Record<string, boolean>>({
-    'ms-1979': true,
-    'ms-2016': true,
+    'ms-2026': true,
+    'ms-2025': true,
   });
 
-  const filtered = TIMELINE_MILESTONES.filter(
-    (m) => selectedEra === 'All' || m.era === selectedEra
-  );
+  const filtered = [...TIMELINE_MILESTONES]
+    .sort((a, b) => b.sortYear - a.sortYear)
+    .filter((m) => selectedEra === 'All' || m.era === selectedEra);
 
   const toggleExpand = (id: string) => {
     setExpandedIds((prev) => ({ ...prev, [id]: !prev[id] }));
@@ -24,8 +24,8 @@ export function HistoryPage() {
     <div>
       <PageHeader
         eyebrow="Chronological Record"
-        title="History & Institutional Timeline (1972–2026)"
-        description="Milestones spanning Rajdhani College’s 1972 evening origin, 1979 NCC 1/3 COY establishment, 2003–2015 Roll of Honour citations, and 2016–2026 annual accomplishments."
+        title="History & Institutional Timeline (2026–1972)"
+        description="Milestones spanning 2026–2016 annual accomplishments, 2015–2003 Roll of Honour citations, 1979 NCC 1/3 COY establishment, and Rajdhani College’s 1972 foundation."
         breadcrumb="History & Timeline"
       />
 
