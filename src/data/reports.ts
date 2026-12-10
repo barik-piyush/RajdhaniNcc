@@ -310,7 +310,7 @@ export const ANNUAL_REPORTS: AnnualReportMeta[] = [
     status: 'partial',
     statusLabel: 'Recent Session (No State Camps/Results)',
     summary:
-      'Latest annual report documenting 52 SD cadets (including the 2026–29 intake), National Sports Climbing Course at NIMAS, Dirang, Arunachal Pradesh (June 2026), and 11 civic/institutional activities through 17 November 2026—including 12th International Yoga Day at Utkal University under Capt. (Dr.) Bibhuti Bhusan Mohapatra.',
+      'Latest annual report documenting 52 SD cadets (including the 2026–29 intake), National Sports Climbing Course at NIMAS, Dirang, Arunachal Pradesh (June 2026), and 11 civic/institutional activities through 17 November 2026—including 12th International Yoga Day at Utkal University under Capt. Dr. Bibhuti Bhusan Mohapatra.',
     documentedCadets: { total: 52, sd: 52, sw: 0 },
     hasCertificateResults: false,
     hasCareerRecords: false,

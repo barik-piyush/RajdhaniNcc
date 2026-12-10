@@ -7,7 +7,8 @@ export function TopographyFallback() {
         inset: 0,
         overflow: 'hidden',
         background:
-          'radial-gradient(ellipse 80% 60% at 72% 35%, rgba(73, 92, 60, 0.28), transparent 65%), radial-gradient(circle at 25% 75%, rgba(209, 173, 86, 0.14), transparent 55%), linear-gradient(160deg, #070908 0%, #111612 55%, #070908 100%)',
+          'radial-gradient(ellipse 80% 60% at 72% 35%, rgba(73, 92, 60, 0.22), transparent 65%), radial-gradient(circle at 25% 75%, rgba(209, 173, 86, 0.12), transparent 55%)',
+        opacity: 0.55,
       }}
     >
       <svg

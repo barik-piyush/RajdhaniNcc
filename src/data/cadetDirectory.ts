@@ -1883,31 +1883,8 @@ export const CADET_DIRECTORY: CadetDirectoryEntry[] = [
     "camps": []
   },
   {
-    "id": "cdt-191",
-    "name": "Anant Charan",
-    "rank": "CDT",
-    "batch": "2023–2026",
-    "division": "SD",
-    "reportYears": [
-      2025
-    ],
-    "camps": []
-  },
-  {
     "id": "cdt-165",
     "name": "Anant Charan Beshra",
-    "rank": "CDT",
-    "batch": "2023–2026",
-    "division": "SD",
-    "reportYears": [
-      2023,
-      2024
-    ],
-    "camps": []
-  },
-  {
-    "id": "cdt-159",
-    "name": "Anil Behera",
     "rank": "CDT",
     "batch": "2023–2026",
     "division": "SD",
@@ -1916,7 +1893,24 @@ export const CADET_DIRECTORY: CadetDirectoryEntry[] = [
       2024,
       2025
     ],
-    "camps": []
+    "camps": [
+      "Odisha Coastal Trek Camp Batch-II (Balasore, 09/01/2026 – 16/01/2026)"
+    ]
+  },
+  {
+    "id": "cdt-159",
+    "name": "Anil Behera",
+    "rank": "LCPL",
+    "batch": "2023–2026",
+    "division": "SD",
+    "reportYears": [
+      2023,
+      2024,
+      2025
+    ],
+    "camps": [
+      "CATC-I (IUC/RDC), Ankurshpur (06/10/2025 – 15/10/2025)"
+    ]
   },
   {
     "id": "cdt-155",
@@ -2018,7 +2012,8 @@ export const CADET_DIRECTORY: CadetDirectoryEntry[] = [
     "division": "SD",
     "reportYears": [
       2023,
-      2024
+      2024,
+      2025
     ],
     "camps": []
   },
@@ -2106,7 +2101,8 @@ export const CADET_DIRECTORY: CadetDirectoryEntry[] = [
     "division": "SD",
     "reportYears": [
       2023,
-      2024
+      2024,
+      2025
     ],
     "camps": []
   },
@@ -2160,7 +2156,9 @@ export const CADET_DIRECTORY: CadetDirectoryEntry[] = [
       2024,
       2025
     ],
-    "camps": []
+    "camps": [
+      "Odisha Coastal Trek Camp Batch-II (Balasore, 09/01/2026 – 16/01/2026)"
+    ]
   },
   {
     "id": "cdt-177",
@@ -2290,7 +2288,9 @@ export const CADET_DIRECTORY: CadetDirectoryEntry[] = [
       2025,
       2026
     ],
-    "camps": []
+    "camps": [
+      "Sports Climbing Course, NIMAS Dirang, Arunachal Pradesh (01/06/2026 – 10/06/2026)"
+    ]
   },
   {
     "id": "cdt-178",
@@ -2355,7 +2355,11 @@ export const CADET_DIRECTORY: CadetDirectoryEntry[] = [
       2025,
       2026
     ],
-    "camps": []
+    "camps": [
+      "CATC-I (IUC/TSC), Sambalpur (01/07/2025 – 10/07/2025)",
+      "CATC-I (IUC/TSC), Nabarangpur (12/07/2025 – 21/07/2025)",
+      "CATC-I (IUC-II/TSC), Nabarangpur (22/07/2025 – 31/07/2025)"
+    ]
   },
   {
     "id": "cdt-173",
@@ -2368,7 +2372,9 @@ export const CADET_DIRECTORY: CadetDirectoryEntry[] = [
       2025,
       2026
     ],
-    "camps": []
+    "camps": [
+      "Odisha Coastal Trek Camp Batch-II (Balasore, 09/01/2026 – 16/01/2026)"
+    ]
   },
   {
     "id": "cdt-182",
@@ -2381,7 +2387,9 @@ export const CADET_DIRECTORY: CadetDirectoryEntry[] = [
       2025,
       2026
     ],
-    "camps": []
+    "camps": [
+      "Leadership & Team Building Camp, NIM Uttarkashi (05/12/2025 – 14/12/2025)"
+    ]
   },
   {
     "id": "cdt-172",
@@ -2407,7 +2415,9 @@ export const CADET_DIRECTORY: CadetDirectoryEntry[] = [
       2025,
       2026
     ],
-    "camps": []
+    "camps": [
+      "Sports Climbing Course, NIMAS Dirang, Arunachal Pradesh (01/06/2026 – 10/06/2026)"
+    ]
   },
   {
     "id": "cdt-183",

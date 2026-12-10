@@ -14,7 +14,7 @@ import {
   Shield,
 } from 'lucide-react';
 import { HeroTopographyCanvas } from '../components/3d/HeroTopographyCanvas';
-import { CollegeLogoBadge, NccLogoBadge } from '../components/common/UnitLogos';
+import { NccLogoBadge } from '../components/common/UnitLogos';
 import { LightboxModal } from '../components/gallery/LightboxModal';
 import { ACTIVITIES_ARCHIVE } from '../data/activities';
 import { ROLL_OF_HONOUR } from '../data/cadetsAndHonours';
@@ -77,9 +77,9 @@ export function HomePage() {
     return () => ctx.revert();
   }, [reducedMotion]);
 
-  const featuredActivity = ACTIVITIES_ARCHIVE.find((a) => a.id === 'act-2025-2') ?? ACTIVITIES_ARCHIVE[0];
+  const featuredActivity = ACTIVITIES_ARCHIVE.find((a) => a.id === 'act-2025-4') ?? ACTIVITIES_ARCHIVE[0];
   const secondaryActivities = ACTIVITIES_ARCHIVE.filter((a) =>
-    ['act-2016-5', 'act-2017-3', 'act-2022-1', 'act-2026-1'].includes(a.id)
+    ['act-2016-5', 'act-2017-3', 'act-2022-1', 'act-2026-2'].includes(a.id)
   );
 
   const featuredHonours = ROLL_OF_HONOUR.filter((h) =>
@@ -95,13 +95,19 @@ export function HomePage() {
   );
 
   const featuredCamps = CAMPS_ARCHIVE.filter((c) =>
-    ['camp-2016-8', 'camp-2017-6', 'camp-2020-4', 'camp-2025-4', 'camp-2026-1'].includes(c.id)
+    ['camp-2016-8', 'camp-2017-6', 'camp-2020-4', 'camp-2025-6', 'camp-2026-1'].includes(c.id)
   );
 
   return (
     <div ref={rootRef}>
       {/* SECTION 1 — HERO */}
       <section className="hero" aria-label="Rajdhani College NCC Unit Hero">
+        <img
+          src="/images/hero-bg.jpg"
+          alt=""
+          className="hero__bg-photo"
+          aria-hidden="true"
+        />
         <HeroTopographyCanvas />
         <div className="hero__scrim" aria-hidden="true" />
 
@@ -128,7 +134,6 @@ export function HomePage() {
                 </div>
               </div>
             </div>
-            <CollegeLogoBadge size={60} />
           </div>
 
           <h1 className="hero__title hero-stagger">
@@ -269,12 +274,12 @@ export function HomePage() {
 
             <div className="framed-photo">
               <img
-                src="/images/2025/2025_p438_1.jpg"
-                alt="Rajdhani College NCC cadets assembled at 6th Odisha Battalion NCC, Puri"
+                src="/images/institutional-identity.jpg"
+                alt="Capt. Dr. Bibhuti Bhusan Mohapatra and cadets with Air chief marshal amar preet singh"
                 loading="lazy"
               />
               <div className="framed-photo__caption">
-                Cadets of NCC (Army) 1/3 COY · Rajdhani College at 6th Odisha Battalion NCC, Puri.
+                Capt. Dr. Bibhuti Bhusan Mohapatra  and cadets with Air Chief Marshal Amar Preet Singh
               </div>
             </div>
           </div>

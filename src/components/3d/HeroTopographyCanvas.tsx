@@ -35,6 +35,7 @@ export function HeroTopographyCanvas() {
         inset: 0,
         pointerEvents: 'none',
         zIndex: 0,
+        opacity: 0.42,
       }}
     >
       <CanvasErrorBoundary fallback={<TopographyFallback />}>

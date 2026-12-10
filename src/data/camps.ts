@@ -660,17 +660,18 @@ export const CAMPS_ARCHIVE: CampRecord[] = [
     "dateRange": "21/05/2025 – 30/05/2025",
     "location": "Puri, Odisha",
     "participantCountLabel": "16 cadets",
-    "sourceCitation": "Report 2025, PDF p. 437"
+    "sourceCitation": "Report 2025, PDF p. 438",
+    "image": "/images/2025/2025_p438_1.jpg"
   },
   {
     "id": "camp-2025-2",
     "year": 2025,
-    "name": "CATC-I (IUC/TSC) Sambalpur & Nabarangpur",
+    "name": "CATC-I (IUC/TSC) Sambalpur",
     "category": "TSC / Pre-TSC",
     "level": "State / Group / Battalion",
-    "dateRange": "01/07/2025 – 31/07/2025 (3 phases)",
-    "location": "Sambalpur & Nabarangpur, Odisha",
-    "participantCountLabel": "CDT Pravash Mandal",
+    "dateRange": "01/07/2025 – 10/07/2025",
+    "location": "Sambalpur, Odisha",
+    "participantCountLabel": "1 cadet (CDT Pravash Mandal)",
     "participants": [
       "CDT Pravash Mandal"
     ],
@@ -679,19 +680,48 @@ export const CAMPS_ARCHIVE: CampRecord[] = [
   {
     "id": "camp-2025-3",
     "year": 2025,
-    "name": "CATC-I (IUC/RDC), Ankurshpur",
-    "category": "RDC / Pre-RDC / IGC",
+    "name": "CATC-I (IUC/TSC) Nabarangpur",
+    "category": "TSC / Pre-TSC",
     "level": "State / Group / Battalion",
-    "dateRange": "06/10/2025 – 15/10/2025",
-    "location": "Ankurshpur, Odisha",
-    "participantCountLabel": "LCPL Anil Behera",
+    "dateRange": "12/07/2025 – 21/07/2025",
+    "location": "Nabarangpur, Odisha",
+    "participantCountLabel": "1 cadet (CDT Pravash Mandal)",
     "participants": [
-      "LCPL Anil Behera"
+      "CDT Pravash Mandal"
     ],
     "sourceCitation": "Report 2025, PDF p. 437"
   },
   {
     "id": "camp-2025-4",
+    "year": 2025,
+    "name": "CATC-I (IUC-II/TSC) Nabarangpur",
+    "category": "TSC / Pre-TSC",
+    "level": "State / Group / Battalion",
+    "dateRange": "22/07/2025 – 31/07/2025",
+    "location": "Nabarangpur, Odisha",
+    "participantCountLabel": "1 cadet (CDT Pravash Mandal)",
+    "participants": [
+      "CDT Pravash Mandal"
+    ],
+    "sourceCitation": "Report 2025, PDF p. 437"
+  },
+  {
+    "id": "camp-2025-5",
+    "year": 2025,
+    "name": "CATC-I (IUC/RDC), Ankurshpur",
+    "category": "RDC / Pre-RDC / IGC",
+    "level": "State / Group / Battalion",
+    "dateRange": "06/10/2025 – 15/10/2025",
+    "location": "Ankurshpur, Odisha",
+    "participantCountLabel": "1 cadet (LCPL Anil Behera)",
+    "participants": [
+      "LCPL Anil Behera"
+    ],
+    "sourceCitation": "Report 2025, PDF p. 437",
+    "image": "/images/2025/2025_p437_2.jpg"
+  },
+  {
+    "id": "camp-2025-6",
     "year": 2025,
     "name": "Leadership & Team Building Camp, NIM Uttarkashi",
     "category": "National / EBSB / NIC / Trekking",
@@ -706,19 +736,31 @@ export const CAMPS_ARCHIVE: CampRecord[] = [
     "image": "/images/2025/2025_p435_1.jpg"
   },
   {
-    "id": "camp-2025-5",
+    "id": "camp-2025-7",
     "year": 2025,
-    "name": "CATC-IV & CATC-V Nabarangpur",
+    "name": "CATC-IV Nabarangpur",
     "category": "CATC / ATC",
     "level": "State / Group / Battalion",
-    "dateRange": "09/12/2025 – 27/12/2025",
+    "dateRange": "09/12/2025 – 18/12/2025",
     "location": "Nabarangpur, Odisha",
-    "participantCountLabel": "12 cadets (CATC-IV) + 4 cadets (CATC-V)",
+    "participantCountLabel": "12 cadets",
     "sourceCitation": "Report 2025, PDF p. 436",
-    "image": "/images/2025/2025_p436_1.jpg"
+    "image": "/images/2025/2025_p436_2.jpg"
   },
   {
-    "id": "camp-2025-6",
+    "id": "camp-2025-8",
+    "year": 2025,
+    "name": "CATC-V Nabarangpur",
+    "category": "CATC / ATC",
+    "level": "State / Group / Battalion",
+    "dateRange": "19/12/2025 – 27/12/2025",
+    "location": "Nabarangpur, Odisha",
+    "participantCountLabel": "4 cadets",
+    "sourceCitation": "Report 2025, PDF p. 437",
+    "image": "/images/2025/2025_p437_1.jpg"
+  },
+  {
+    "id": "camp-2025-9",
     "year": 2025,
     "name": "Odisha Coastal Trek Camp Batch-II",
     "category": "National / EBSB / NIC / Trekking",
@@ -731,7 +773,8 @@ export const CAMPS_ARCHIVE: CampRecord[] = [
       "CDT Anant Charan Besra",
       "CDT Somanath Nayak"
     ],
-    "sourceCitation": "Report 2025, PDF p. 435"
+    "sourceCitation": "Report 2025, PDF p. 436",
+    "image": "/images/2025/2025_p436_1.jpg"
   },
   {
     "id": "camp-2026-1",
